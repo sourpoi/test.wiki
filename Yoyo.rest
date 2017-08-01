@@ -1,3 +1,6 @@
 YO!
 ==
 Hey.
+
+.. image:: _img/10-dithering-opt.jpg
+

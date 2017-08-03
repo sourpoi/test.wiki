@@ -1,4 +1,4 @@
 My Page Title
 =============
 * This
-* That
+* :ref:`That`
